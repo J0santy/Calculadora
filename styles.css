@@ -1,0 +1,231 @@
+/* Importación de fuentes personalizadas */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Fira+Code:wght@400;500&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(125deg, #f3e1be 0%, #d9b48b 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+    font-family: 'Inter', sans-serif;
+    position: relative;
+}
+
+/* Decoración sutil de hojas otoñales en el fondo (opcional) */
+body::before {
+    content: "🍂🍁";
+    font-size: 140px;
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    opacity: 0.08;
+    pointer-events: none;
+    transform: rotate(-15deg);
+}
+
+body::after {
+    content: "🍂🍁";
+    font-size: 180px;
+    position: absolute;
+    top: 20px;
+    right: 10px;
+    opacity: 0.06;
+    pointer-events: none;
+    transform: rotate(10deg);
+}
+
+.app-container {
+    max-width: 620px;
+    width: 100%;
+    background: #fffaf2;
+    border-radius: 2.5rem;
+    box-shadow: 0 30px 45px -20px rgba(60, 30, 10, 0.4), 0 1px 2px rgba(0,0,0,0.05);
+    overflow: hidden;
+    transition: all 0.25s ease;
+    border: 1px solid #f5e2c1;
+    backdrop-filter: blur(0px);
+    position: relative;
+    z-index: 2;
+}
+
+.page {
+    padding: 2rem 2rem 2.2rem 2rem;
+}
+
+/* Tipografía principal para títulos */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 0.35rem;
+    color: #6b3f1c;
+    letter-spacing: -0.5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+h1 small {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.7rem;
+    background: #f0dbc0;
+    padding: 4px 12px;
+    border-radius: 60px;
+    font-weight: 500;
+    color: #9b5e2c;
+    letter-spacing: 0;
+}
+
+.sub {
+    font-family: 'Inter', sans-serif;
+    color: #b66b2e;
+    border-left: 4px solid #e67e22;
+    padding-left: 14px;
+    margin: 12px 0 28px 0;
+    font-weight: 500;
+    font-size: 0.9rem;
+    background: linear-gradient(90deg, #fef5e8, transparent);
+    border-radius: 0 12px 12px 0;
+}
+
+.input-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    color: #8b4e1c;
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.85rem;
+    letter-spacing: 0.2px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 12px 18px;
+    font-size: 1rem;
+    font-family: 'Inter', sans-serif;
+    border: 2px solid #ecdbba;
+    border-radius: 2rem;
+    background: #ffffff;
+    transition: 0.2s;
+    outline: none;
+    font-weight: 500;
+    color: #4a2a10;
+}
+
+input:focus {
+    border-color: #e67e22;
+    box-shadow: 0 0 0 3px rgba(230, 126, 34, 0.15);
+    background: #fffef8;
+}
+
+.btn-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 28px 0 22px 0;
+}
+
+button {
+    font-family: 'Inter', sans-serif;
+    background: #b35f1a;
+    border: none;
+    padding: 10px 20px;
+    font-weight: 600;
+    border-radius: 3rem;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+    color: white;
+    box-shadow: 0 3px 6px rgba(80, 40, 10, 0.15);
+    flex: 1 0 auto;
+    letter-spacing: 0.2px;
+}
+
+button.operation {
+    background: #c16f2e;
+}
+button.operation:hover {
+    background: #dc802e;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(160, 80, 20, 0.25);
+}
+button.special {
+    background: #9c4d1a;
+}
+button.nav-btn {
+    background: #a55d27;
+    margin-top: 12px;
+    width: 100%;
+}
+button.nav-btn:hover {
+    background: #87471a;
+    transform: translateY(-2px);
+}
+button:active {
+    transform: translateY(1px);
+}
+
+.result-area {
+    background: #fef4e8;
+    border-radius: 2rem;
+    padding: 16px 22px;
+    margin-top: 20px;
+    border: 1px solid #f0d5b0;
+    box-shadow: inset 0 1px 3px #fff4e6, 0 4px 8px rgba(0,0,0,0.02);
+    transition: all 0.2s;
+}
+
+.result-label {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #c2752c;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.result-value {
+    font-family: 'Fira Code', monospace;
+    font-size: 1.9rem;
+    font-weight: 600;
+    color: #70441c;
+    word-break: break-word;
+    letter-spacing: -0.5px;
+    margin-top: 6px;
+}
+
+.footer-info {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.7rem;
+    text-align: center;
+    color: #c28a56;
+    margin-top: 28px;
+    border-top: 1px dashed #ecdbba;
+    padding-top: 16px;
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+    .page { padding: 1.5rem; }
+    .btn-group button { font-size: 0.8rem; padding: 8px 12px; }
+    h1 { font-size: 1.6rem; }
+    .result-value { font-size: 1.4rem; }
+}

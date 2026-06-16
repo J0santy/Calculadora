@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Calculadora + Edad | JavaScript</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-container">
+    <!-- PÁGINA 1: CALCULADORA BÁSICA -->
+    <div id="calculatorPage" class="page">
+        <h1>🧮 Calculadora ES6 <small>scripting</small></h1>
+        <div class="sub">Operaciones: suma, resta, multiplicación, división, potencia y factorial</div>
+
+        <div class="input-group">
+            <label>🔢 Primer número (A)</label>
+            <input type="number" id="num1" placeholder="Ejemplo: 8" step="any" value="5">
+        </div>
+
+        <div class="input-group">
+            <label>🔢 Segundo número (B) <span style="font-weight:normal">(potencia: A^B | factorial usa solo A)</span></label>
+            <input type="number" id="num2" placeholder="Ejemplo: 3" step="any" value="3">
+        </div>
+
+        <div class="btn-group">
+            <button class="operation" id="btnSum">➕ Sumar</button>
+            <button class="operation" id="btnSub">➖ Restar</button>
+            <button class="operation" id="btnMul">✖️ Multiplicar</button>
+            <button class="operation" id="btnDiv">➗ Dividir</button>
+            <button class="operation special" id="btnPow">⚡ Potencia (A^B)</button>
+            <button class="operation special" id="btnFact">🧠 Factorial (A!)</button>
+        </div>
+
+        <div class="result-area">
+            <div class="result-label">RESULTADO</div>
+            <div class="result-value" id="calcResult">—</div>
+        </div>
+
+        <button id="goToAgeBtn" class="nav-btn" style="background:#2563eb; margin-top: 1.2rem;">📅 Calcular Edad → Ir a otra página</button>
+        <div class="footer-info">
+            💡 JavaScript puro | Eventos DOM | Manipulación dinámica
+        </div>
+    </div>
+
+    <!-- PÁGINA 2: CALCULADORA DE EDAD -->
+    <div id="agePage" class="page" style="display: none;">
+        <h1>🎂 Calculadora de Edad <small>años vividos</small></h1>
+        <div class="sub">Ingresa tu fecha de nacimiento y descubre tu edad exacta</div>
+
+        <div class="input-group">
+            <label>📆 Fecha de nacimiento</label>
+            <input type="date" id="birthDate" value="2000-06-15" max="2026-12-31">
+        </div>
+
+        <button id="calculateAgeBtn" class="operation" style="background:#2b6e4e; width:100%;">✨ Calcular edad actual</button>
+
+        <div class="result-area" style="margin-top: 20px;">
+            <div class="result-label">EDAD (años)</div>
+            <div class="result-value" id="ageResult">—</div>
+        </div>
+
+        <button id="backToCalculatorBtn" class="nav-btn" style="background:#4b5563; margin-top: 1rem;">⬅ Volver a la Calculadora</button>
+        <div class="footer-info">
+            📌 Validación y cálculo preciso | considerando si ya cumplió años este año
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
